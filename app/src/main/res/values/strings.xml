@@ -3,5 +3,8 @@
     <string name="entry_siswa">Tambah Siswa</string>
     <string name="back">Kembali</string>
 
+    <string name="nama">Nama Siswa*</string>
+    <string name="alamat">Alamat*</string>
+    <string name="telpon">Telepon*</string>
 
 </resources>
