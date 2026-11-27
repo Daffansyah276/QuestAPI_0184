@@ -1,3 +1,9 @@
 package com.example.myapplication.uicontroller.viewmodel
 
-// StatusUiSiswa is declared in HomeViewModel.kt
+import com.example.myapplication.modeldata.DataSiswa
+
+sealed interface StatusUiSiswa {
+    data class Success(val siswa: List<DataSiswa> = listOf()) : StatusUiSiswa
+    object Error : StatusUiSiswa
+    object Loading : StatusUiSiswa
+}
